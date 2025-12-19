@@ -1,0 +1,34 @@
+p{
+    /* color name  - rgb(r,g,b) -hexa code*/
+    color: #127412;
+    background-color: beige;
+    font-family: Arial,sans-serif,cambria;
+    font-size: 120%;
+    font-weight: bold;
+    font-style: italic;
+    font-variant: small-caps;
+    /* font: font-weight font-variant font-size font-family */
+    font: bold normal 50px cambria;
+
+    text-align: left;
+    text-decoration: underline;
+    text-indent: 1cm;
+    text-transform: capitalize;
+    white-space: pre;
+    line-height: 1cm;
+}
+h2,p,span{
+    color: #127412;
+    background-color: beige;
+}
+span + i{
+    color:blueviolet;
+}
+
+span>i{
+    font-size: 50px;
+}
+
+span i{
+    text-decoration: underline;
+}

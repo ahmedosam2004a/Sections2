@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Array</title>
+    </head>
+    <body>
+        <h2>Javascript Array Methods</h2>
+        <p id="demo"></p>
+        <button onclick="Add()">Add item</button>
+        <button onclick="Delete()">Remove item</button>
+
+        <script>
+            var cars = new Array("Fiat", "Volvo", "BMW");
+            document.getElementById('demo').innerHTML = cars;
+
+            function Add()
+            {
+                let x = prompt("Enter array element to add: ");
+                cars.push(x);
+                document.getElementById('demo').innerHTML = cars;
+            }
+
+            function Delete()
+            {
+                cars.pop();
+                document.getElementById('demo').innerHTML = cars;
+            }
+
+        </script>
+    </body>
+</html>

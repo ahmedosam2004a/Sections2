@@ -1,0 +1,58 @@
+p{
+    /* color name - rgb() - hexa code */
+    color: #f6056d;
+    background-color: aqua;
+    font-family: cambria,Arial,sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+    font-variant: small-caps;
+    /* font: font-weight font-variant font-size font-family */
+    font: bold normal 20px Arial;
+
+    text-align: justify;
+    text-decoration: underline;
+    text-indent: 2cm;
+    text-transform: capitalize;
+    white-space: nowrap;
+    line-height: 5cm;
+}
+h1,p,span{
+    color: red;
+}
+b>i{
+    background-color: beige;
+}
+b i{
+    font-size: 50px;
+}
+b+i{
+    background-color: grey;
+}
+#section{
+    color: blue;
+}
+.h{
+    font-style: italic;
+}
+table[border="1"]{
+    text-align: center;
+}
+
+i:hover{
+    color: blue;
+}
+
+a:hover{
+    text-decoration: overline;
+}
+a:link{
+    text-decoration: line-through;
+}
+a:visited{
+    color: rgb(43, 226, 134);
+}
+a:active{
+    color: red;
+}
+

@@ -1,0 +1,58 @@
+/* how to combine more than one tag */
+
+p, h1, h2{
+    color: blueviolet;
+}
+/* choose an element if it is somewhere inside the parent tag */
+p:hover{
+    background-color: beige;
+    
+}
+
+/* chooses an element that immediately follows another */
+b + i {
+    color: bisque;
+}
+
+/* selects an em only if its immediate parent is h2 */
+h2 > em{
+    color: blue;
+}
+
+table[border="2px"] {
+    background-color: green;
+}
+h2[name="h"]
+{text-decoration: underline;}
+
+/* id and class */
+/* id */
+#one{
+    font-size: 40px;
+}
+/* class */
+h2[class="heading"]{
+    font-style:italic;
+}
+
+div {background-color: #66FFFF}
+
+span.color{color: red}
+
+/* :link styles unvisited links.
+:visited styles visited links.
+:active styles active (being clicked) links.
+:hover styles links when hovered over with the mouse. */
+
+a:link{
+    color: aqua;
+}
+a:visited{
+    color:green;
+}
+a:active{
+    font-style: italic;
+}
+a:hover{
+    text-decoration: line-through;
+}

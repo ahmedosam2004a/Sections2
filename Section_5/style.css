@@ -1,0 +1,48 @@
+/* em: This unit is relative to the font size of the element. 
+For example, if the font size of the parent element is 16 pixels, then 1em would be equal to 16 pixels. If you set the font size of an element to 2em, it would be twice the size of its parent's font size.
+
+ex: Similar to the 'em' unit, but it's based on the height of the font's lowercase 'x'. 
+Like 'em', it's also relative to the font size of the element.
+
+px: This unit represents pixels, which are fixed-size units used for screen display. 
+One pixel is typically equal to one dot on the screen.
+
+%: This unit represents a percentage of the parent element. 
+For example, if you set the width of a div to 50%, it will be half the width of its parent element. 
+
+in (inches): This is a physical unit of measurement equal to 1/12 of a foot or exactly 2.54 centimeters. 
+It's commonly used in print design, where precise physical dimensions are important.
+
+cm (centimeters): Another physical unit of measurement, equal to one hundredth of a meter. 
+It's frequently used in both print and digital design contexts, especially in regions where the metric system is prevalent.
+
+mm (millimeters): This is a smaller unit than centimeters, equal to one thousandth of a meter. 
+It's often used for more precise measurements, particularly in print design or when very fine adjustments are necessary.
+
+pt (points): Points are a unit of length commonly used in typography and desktop publishing. 
+One point is equal to 1/72 of an inch or around 0.3527 millimeters. Points are often used to specify font sizes and other typographic elements.
+
+pc (picas): Picas are another unit commonly used in typography and desktop publishing. 
+One pica is equal to 12 points or around 1/6 of an inch. Picas are often used for measuring column widths and other layout elements in print design.
+*/
+
+p{
+    font-family:sans-serif, Arial, helvetica;
+    font-size: 20px;
+    font-weight: bold;
+    font-variant: small-caps;
+    font-style: italic;
+    color: #00f;
+    background-color: #dacfc0;
+    text-align:center;
+    text-decoration:underline;
+    text-transform:lowercase;
+    text-indent: 5px;
+    white-space: nowrap; /* pre normal*/
+    line-height: 30pt;
+}
+
+h2,h3,h4{
+    /*font: font-weight font-variant font-size font-family*/
+    font: bold normal 14pt sans-serif; 
+}
